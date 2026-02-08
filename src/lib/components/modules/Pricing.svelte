@@ -6,21 +6,38 @@
 	const pricingData = [
 		{
 			type: '2 BHK',
-			area: '1375 Sq.Ft',
-			price: '₹ 2.30 Cr*',
-			suffix: 'Onwards'
+			area: '1380 Sq.Ft',
+			price: '₹ 1.63 Cr*',
+			suffix: 'Onwards',
+			heading: "Premium"
 		},
 		{
 			type: '3 BHK',
-			area: '1850 - 2450 Sq.Ft',
-			price: '₹ 3.00 Cr - 4.00 Cr*',
-			suffix: 'Onwards'
+			area: '1880 Sq.Ft',
+			price: '₹ 2.20 Cr*',
+			suffix: 'Onwards',
+			heading: "OPTIMAL"
+		},
+		{
+			type: '3 BHK',
+			area: '2110 Sq.Ft',
+			price: '₹ 2.52 Cr*',
+			suffix: 'Onwards',
+			heading: "LAVISH"
+		},
+		{
+			type: '3 BHK',
+			area: '2400 Sq.Ft',
+			price: '₹ 2.85 Cr*',
+			suffix: 'Onwards',
+			heading: "OPULENT"
 		},
 		{
 			type: '4 BHK',
-			area: '2700 Sq.Ft',
-			price: '₹ 4.40 Cr*',
-			suffix: 'Onwards'
+			area: '2609 Sq.Ft',
+			price: '₹ 3.10 Cr*',
+			suffix: 'Onwards',
+			heading: "POLISHED"
 		}
 	];
 	let openModal = $state(false);
@@ -61,7 +78,7 @@
 						<span
 							class="inline-block py-1 px-4 rounded-full bg-black/40 border border-white/10 text-gray-300 text-sm tracking-wider uppercase font-medium mb-4 group-hover:border-[#B18E4E]/50 transition-colors"
 						>
-							Premium Apartment
+							{item?.heading} Apartment
 						</span>
 						<h3 class="text-5xl font-bold text-white">{item.type}</h3>
 					</div>
