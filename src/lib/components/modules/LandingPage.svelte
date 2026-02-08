@@ -45,7 +45,7 @@
 						<span class="text-[#B18E4E]">●</span> 35 Floors
 					</li>
 					<li class="flex items-center gap-2">
-						<span class="text-[#B18E4E]">●</span> 1375 - 2700 SqFt
+						<span class="text-[#B18E4E]">●</span> 1380 - 2700 SqFt
 					</li>
 				</ul>
 
@@ -66,7 +66,7 @@
 							Starting Price
 						</p>
 						<p class="text-3xl font-semibold text-white">
-							₹ 2.30 Cr*
+							₹ 1.63 Cr*
 							<span class="text-sm font-normal text-white">Onwards</span>
 						</p>
 					</div>
